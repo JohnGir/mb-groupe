@@ -1,0 +1,1 @@
+Mets ici tes photos (JPG, moins de 300 Ko). Puis écris leur nom dans data/site.js.
