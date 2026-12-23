@@ -1,4 +1,5 @@
 import Reveal from '../components/Reveal';
+import Slideshow from '../components/Slideshow';
 import Countdown from '../components/Countdown';
 import DevisForm from '../components/DevisForm';
 import { site } from '../data/site';
@@ -38,9 +39,16 @@ export default function Home() {
       <section id="galerie" className="sec">
         <Reveal><h2>Nos moments forts</h2></Reveal>
         <div className="gal">
-          {site.galerie.map((g, i) => (
-            <div key={g} className={`ph p${i}`} style={{ backgroundImage: `url(${g}), linear-gradient(135deg, hsl(${270 + i * 18},60%,35%), #12081f)` }} />
-          ))}
+          {site.galerie.map((g, i) => {
+            const cat = typeof g === 'string' ? { titre: '', images: [g] } : g;
+            return (
+              <Slideshow key={cat.titre || g} className={`ph p${i}`} images={cat.images} interval={3000 + i * 500}
+                fallback={`linear-gradient(135deg, hsl(${270 + i * 25},60%,35%), #12081f)`}
+                shade="linear-gradient(to top, rgba(10,6,18,.8), rgba(10,6,18,0) 55%)">
+                {cat.titre ? <span className="cap">{cat.titre}</span> : null}
+              </Slideshow>
+            );
+          })}
         </div>
       </section>
 
