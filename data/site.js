@@ -3,7 +3,7 @@ export const site = {
   nom: "MB Groupe",
   slogan: "Nous créons des événements dont on se souvient",
   ville: "Abidjan, Côte d’Ivoire",
-  whatsapp: "2250702021318", // indicatif + numéro, sans + ni espaces
+  whatsapp: "2250102637461", // indicatif + numéro, sans + ni espaces
   email: "contact@mbgroupe.com",
   // Prochain événement (compte à rebours). Format : AAAA-MM-JJTHH:MM:SS
   prochain: { titre: "Prochain événement : à annoncer", date: "2027-03-20T18:00:00" },
