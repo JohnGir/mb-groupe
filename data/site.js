@@ -7,7 +7,7 @@ export const site = {
   email: "contact@mbgroupe.com",
   // Prochain événement (compte à rebours). Format : AAAA-MM-JJTHH:MM:SS
   prochain: { titre: "Prochain événement : à annoncer", date: "2027-03-20T18:00:00" },
-  chiffres: [["50+", "événements réalisés"], ["1 000+", "participants accueillis"], ["3", "ans d’expérience"]],
+  chiffres: [["50+", "événements réalisés"], ["10 000+", "participants accueillis"], ["3", "ans d’expérience"]],
   services: [
     { t: "Concerts & festivals", d: "Scène, son, lumière, logistique et billetterie." },
     { t: "Événements d’entreprise", d: "Séminaires, soirées de gala, lancements de produits." },
